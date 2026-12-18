@@ -5,6 +5,7 @@ const FunctionalDemo = () => {
     count++
     console.log(count)
    } 
+   
   return (
     <div>
       <h2>count : {count}</h2>
