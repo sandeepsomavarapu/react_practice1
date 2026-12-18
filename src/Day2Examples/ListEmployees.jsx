@@ -14,11 +14,17 @@ export default class ListEmployees extends Component {
             ]
         }
     }
+    handleDelete=(id)=>{
+        this.setState((prevState)=>({
+            employees:prevState.employees.filter((employee)=>employee.id!==id)
+        })
+        )
+    }
     render() {
         return (
             <div align="center">
                 <h2>Employee Info</h2>
-                <table border="2">
+                <table className="table table-hover table-dark">
                     <thead>
                         <tr>
                             <th>EmpId</th>
@@ -38,8 +44,8 @@ export default class ListEmployees extends Component {
                                     <td>{emp.department}</td>
                                     <td>{emp.salary}</td>
                                     <td>
-                                        <button>Delete</button>
-                                        <button>Edit</button>
+                                        <button className='btn btn-danger' onClick={()=>this.handleDelete(emp.id)}><i class="fa-solid fa-trash"></i></button>
+                                        <button className='btn btn-primary'><i class="fa-solid fa-pen-to-square"></i></button>
                                     </td>
                                 </tr>
                             </tbody>

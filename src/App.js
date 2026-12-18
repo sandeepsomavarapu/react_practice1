@@ -9,6 +9,7 @@ import FunctionalDemo from './Day2Examples/FunctionalDemo';
 import ListEmployees from './Day2Examples/ListEmployees';
 import FunctionalComponentDemo from './FunctionalComponentDemo';
 import Welcome from './Welcome';
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 
 function App() {
