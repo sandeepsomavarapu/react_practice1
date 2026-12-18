@@ -4,7 +4,9 @@ import Sandeep, { Child1, Greet } from './Child';
 import ClassComponent from './ClassComponent';
 import ClassComponentDemo from './ClassComponentDemo';
 import ClassDemo from './Day2Examples/ClassDemo';
+import EmployeeInfo from './Day2Examples/EmployeeInfo';
 import FunctionalDemo from './Day2Examples/FunctionalDemo';
+import ListEmployees from './Day2Examples/ListEmployees';
 import FunctionalComponentDemo from './FunctionalComponentDemo';
 import Welcome from './Welcome';
 
@@ -12,13 +14,11 @@ import Welcome from './Welcome';
 function App() {
   return (
     <div>
-
-      <p>welcome to REACT</p>
-      
+      {/* <h2>App Component</h2> */}
+      {/* <EmployeeInfo></EmployeeInfo> */}
+      <ListEmployees></ListEmployees>
       {/* <FunctionalDemo></FunctionalDemo> */}
-      <ClassDemo></ClassDemo>
-
-      
+      {/* <ClassDemo></ClassDemo> */}
       {/* <Sandeep></Sandeep>
       <Child1></Child1>
       <Welcome></Welcome>
