@@ -7,6 +7,7 @@ import ClassDemo from './Day2Examples/ClassDemo';
 import EmployeeInfo from './Day2Examples/EmployeeInfo';
 import FunctionalDemo from './Day2Examples/FunctionalDemo';
 import ListEmployees from './Day2Examples/ListEmployees';
+import PropsDemo from './Day2Examples/PropsDemo';
 import FunctionalComponentDemo from './FunctionalComponentDemo';
 import Welcome from './Welcome';
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -15,6 +16,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 function App() {
   return (
     <div>
+      <PropsDemo  name="NTT"></PropsDemo>
       {/* <h2>App Component</h2> */}
       {/* <EmployeeInfo></EmployeeInfo> */}
       <ListEmployees></ListEmployees>

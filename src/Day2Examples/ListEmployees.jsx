@@ -1,25 +1,21 @@
-import React, { Component } from 'react'
+import {Component} from 'react'
 
 export default class ListEmployees extends Component {
     constructor(props) {
-        super(props)
+        super(props);
         this.state = {
             employees: [
-                { id: 101, name: 'suresh', department: 'IT', salary: 80000 },
-                { id: 102, name: 'ramesh', department: 'Admin', salary: 89000 },
-                { id: 103, name: 'naresh', department: 'HR', salary: 78000 },
-                { id: 104, name: 'rajesh', department: 'Admin', salary: 57000 },
-                { id: 105, name: 'kumar', department: 'IT', salary: 78900 },
-                { id: 106, name: 'sandeep', department: 'HR', salary: 18000 }
+               
             ]
-        }
+        };
     }
-    handleDelete=(id)=>{
-        this.setState((prevState)=>({
-            employees:prevState.employees.filter((employee)=>employee.id!==id)
-        })
-        )
-    }
+
+    handleDelete = (id) => {
+        this.setState((prevState) => ({
+            employees: prevState.employees.filter((employee) => employee.id !== id)
+        }));
+    };
+
     render() {
         return (
             <div align="center">
@@ -34,24 +30,37 @@ export default class ListEmployees extends Component {
                             <th>Action</th>
                         </tr>
                     </thead>
-                    {
-                        this.state.employees.map(emp =>
-
-                            <tbody key={emp.id}>
-                                <tr>
+                    <tbody>
+                        {this.state.employees.length > 0 ? (
+                            this.state.employees.map((emp) => (
+                                <tr key={emp.id}>
                                     <td>{emp.id}</td>
                                     <td>{emp.name}</td>
                                     <td>{emp.department}</td>
                                     <td>{emp.salary}</td>
                                     <td>
-                                        <button className='btn btn-danger' onClick={()=>this.handleDelete(emp.id)}><i class="fa-solid fa-trash"></i></button>
-                                        <button className='btn btn-primary'><i class="fa-solid fa-pen-to-square"></i></button>
+                                        <button
+                                            className="btn btn-danger me-2"
+                                            onClick={() => this.handleDelete(emp.id)}
+                                        >
+                                            <i className="fa-solid fa-trash"></i>
+                                        </button>
+                                        <button className="btn btn-primary">
+                                            <i className="fa-solid fa-pen-to-square"></i>
+                                        </button>
                                     </td>
                                 </tr>
-                            </tbody>
+                            ))
+                        ) : (
+                            <tr>
+                                <td colSpan="5" className="text-center">
+                                    No Employees to Display
+                                </td>
+                            </tr>
                         )}
+                    </tbody>
                 </table>
             </div>
-        )
+        );
     }
 }
