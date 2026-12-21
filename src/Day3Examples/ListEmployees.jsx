@@ -18,9 +18,10 @@ export default class ListEmployees extends Component {
         this.departmentRef = React.createRef();
         this.salaryRef = React.createRef();
     }
-
+  
     handleSubmit = (event) => {
         event.preventDefault();
+        console.log(this.props)
 
         const name = this.nameRef.current.value.trim();
         const department = this.departmentRef.current.value.trim();
