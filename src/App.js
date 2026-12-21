@@ -18,7 +18,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 function App() {
   return (
     <div>
-      <ProductsList></ProductsList>
+      <ProductsList msg="it from parent" name="suresh" age="22"></ProductsList>
       {/* <PropsDemo  name="NTT"></PropsDemo> */}
       {/* <h2>App Component</h2> */}
       {/* <EmployeeInfo></EmployeeInfo> */}
