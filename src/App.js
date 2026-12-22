@@ -13,6 +13,7 @@ import Page1 from './Day3Examples/Page1';
 import Page2 from './Day3Examples/Page2';
 import Page3 from './Day3Examples/Page3';
 import ProductsList from './Day3Examples/ProductsList';
+import LifeCycleDemo from './Day4Examples/LifeCycleDemo';
 import FunctionalComponentDemo from './FunctionalComponentDemo';
 import Welcome from './Welcome';
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -23,20 +24,23 @@ function App() {
   return (
     <div>
 
-      <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
-        <div class="container-fluid">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <Link class="nav-link active" to="page1">Page</Link>
+      <nav className="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div className="container-fluid">
+          <ul className="navbar-nav">
+            <li className="nav-item">
+              <Link className="nav-link active" to="page1">Page</Link>
             </li>
-            <li class="nav-item">
-              <Link class="nav-link active" to="page2">Page2</Link>
+            <li className="nav-item">
+              <Link className="nav-link active" to="page2">Page2</Link>
             </li>
-            <li class="nav-item">
-              <Link class="nav-link active" to="page3">Page3</Link>
+            <li className="nav-item">
+              <Link className="nav-link active" to="page3">Page3</Link>
             </li>
-            <li class="nav-item">
-              <Link class="nav-link active" to="listemps">Employees</Link>
+            <li className="nav-item">
+              <Link className="nav-link active" to="listemps">Employees</Link>
+            </li>
+             <li className="nav-item">
+              <Link className="nav-link active" to="methods">LifeCycle</Link>
             </li>
 
           </ul>
@@ -48,6 +52,7 @@ function App() {
         <Route path='page1' Component={Page1}></Route>
         <Route path='page2' Component={Page2}></Route>
         <Route path='page3' Component={Page3}></Route>
+        <Route path='methods' Component={LifeCycleDemo}></Route>
         <Route path='listemps' Component={ListEmployees}></Route>
       </Routes>
     </div>
