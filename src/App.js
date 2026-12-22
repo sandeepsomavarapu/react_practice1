@@ -14,6 +14,7 @@ import Page2 from './Day3Examples/Page2';
 import Page3 from './Day3Examples/Page3';
 import ProductsList from './Day3Examples/ProductsList';
 import LifeCycleDemo from './Day4Examples/LifeCycleDemo';
+import ListUsers from './Day4Examples/ListUsers';
 import FunctionalComponentDemo from './FunctionalComponentDemo';
 import Welcome from './Welcome';
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -39,10 +40,12 @@ function App() {
             <li className="nav-item">
               <Link className="nav-link active" to="listemps">Employees</Link>
             </li>
-             <li className="nav-item">
+            <li className="nav-item">
               <Link className="nav-link active" to="methods">LifeCycle</Link>
             </li>
-
+            <li className="nav-item">
+              <Link className="nav-link active" to="users">Users</Link>
+            </li>
           </ul>
         </div>
       </nav>
@@ -52,6 +55,7 @@ function App() {
         <Route path='page1' Component={Page1}></Route>
         <Route path='page2' Component={Page2}></Route>
         <Route path='page3' Component={Page3}></Route>
+        <Route path='users' Component={ListUsers}></Route>
         <Route path='methods' Component={LifeCycleDemo}></Route>
         <Route path='listemps' Component={ListEmployees}></Route>
       </Routes>
