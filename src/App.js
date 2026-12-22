@@ -14,6 +14,7 @@ import Page2 from './Day3Examples/Page2';
 import Page3 from './Day3Examples/Page3';
 import ProductsList from './Day3Examples/ProductsList';
 import LifeCycleDemo from './Day4Examples/LifeCycleDemo';
+import ListProducts from './Day4Examples/ListProducts';
 import ListUsers from './Day4Examples/ListUsers';
 import FunctionalComponentDemo from './FunctionalComponentDemo';
 import Welcome from './Welcome';
@@ -46,6 +47,9 @@ function App() {
             <li className="nav-item">
               <Link className="nav-link active" to="users">Users</Link>
             </li>
+              <li className="nav-item">
+              <Link className="nav-link active" to="products">Products</Link>
+            </li>
           </ul>
         </div>
       </nav>
@@ -58,6 +62,7 @@ function App() {
         <Route path='users' Component={ListUsers}></Route>
         <Route path='methods' Component={LifeCycleDemo}></Route>
         <Route path='listemps' Component={ListEmployees}></Route>
+        <Route path='products' Component={ListProducts}></Route>
       </Routes>
     </div>
   );
