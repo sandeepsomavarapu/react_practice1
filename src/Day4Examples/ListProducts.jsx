@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import axios from 'axios';
+import ListUsers from './ListUsers'
 const API_URL = "http://localhost:1234/products";
+
 
 export default function ListProducts() {
     const [products, setProducts] = useState([])

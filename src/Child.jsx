@@ -1,7 +1,11 @@
+import { useContext } from "react"
+import { CartContext } from "./Day4Examples/CartContext"
 
 export default function Child() {
+    const{addToCart}=useContext(CartContext)
     return(
         <div>
+            Child :<button onClick={addToCart}>AddToCart</button>
             <h2>from child component</h2>
             <h3>to use component outside it must be exported</h3>
 
